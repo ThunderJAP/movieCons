@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860039503266",
+    "project_id": "movie-cons",
+    "storage_bucket": "movie-cons.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860039503266:android:7421fef7876370af5ce6fb",
+        "android_client_info": {
+          "package_name": "com.example.moviecorn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5HiSkge2k9yy_E1GJhL3945DODGTsExk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,74 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginTop="25dp">
+
+            <EditText
+                android:id="@+id/etMovieTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Movie Title"
+                android:layout_marginTop="15dp" />
+
+            <EditText
+                android:id="@+id/etMovieDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Description"
+                android:layout_marginTop="15dp" />
+            <EditText
+                android:id="@+id/etMovieGenre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Genre"
+                android:layout_marginTop="15dp" />
+            <EditText
+            android:id="@+id/etMovieDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Duration (Tap to select)"
+            android:focusable="false"
+            android:clickable="true"
+            android:layout_marginTop="15dp" />
+
+
+
+            <EditText
+                android:id="@+id/etMoviePrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:hint="Ticket Price"
+                android:layout_marginTop="15dp" />
+
+            <Button
+                android:id="@+id/btnUploadMovie"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Add Movie"
+                android:layout_marginTop="20dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Logout"
+        android:src="@android:drawable/ic_lock_power_off"
+        android:tint="@android:color/white"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp" />
+
+</FrameLayout>
